@@ -31,21 +31,16 @@
 **1. 同步必须全量，禁止半头子。** 这个项目是超长期项目。每次发版 / 功能更新 / 界面变更，以下必须**一起**更新，
 不许只改一处、也不许交半成品：
 
-- 主站：`website/` 源码（releases.ts → `i18n/zh.ts` + `en.ts` → `public/shots/` 截图 → `links.ts`）；
-- 镜像站：同一份源码，推送后由 `website.yml` 自动更新（不需要手动操作）；
-- 介绍页：`README.md` / `README_ZH.md` / `i18n/*/README.md` 的版本、下载、链接入口（中文介绍页指镜像站，其它语言指主站）；
+- 介绍页：`README.md` / `README_ZH.md` / `i18n/*/README.md` 的版本、下载、链接入口（统一指向本仓库 GitHub Releases）；
 - 文档：`docs/zh` + `docs/en`（成对）、`docs/*/README.md` 索引、`meta/CHANGELOG.md`、`meta/HANDOFF.md`；
-- APK：`gradle.properties` 版本号 → Release 资产 → 官网下载直链版本号一致。
+- APK：`gradle.properties` 版本号 → Release 资产，版本号一致。
 
-**发布前逐项确认**：主站 <https://zzy89216.github.io/ZyNova/>、中文 <https://zzy89216.github.io/ZyNova/zh-CN/>、
-镜像站 <https://zynova-launcher.pages.dev/>（根默认中文）、`/EN/`、页脚「镜像站」入口、README 链接、坏链 0、CI 全绿。
+**发布前逐项确认**：README 各语言链接、文档坏链 0、CI 全绿。
 任何一项没过，就不算完成。
 
 **2. 密钥只给 GitHub Token。** 维护者日常只会提供 **GitHub Token**（用于推送 / 触发 Actions），
 不需要、也不应该再次提供 Cloudflare 密钥：
 
-- `CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID` 已存在仓库 Actions Secrets（加密，仓库无明文）；
-- 需要重新发布镜像时，用 GitHub API 触发 `Website` workflow（`workflow_dispatch`）即可，workflow 会自动读取 Secrets；
 - R2 / APK 镜像已取消，不再需要任何 R2 密钥；
 - **不要**向维护者索要 Cloudflare 账号密码或重复索要 Token。若 Token 失效，才请维护者重新生成一次。
 
@@ -62,7 +57,6 @@
 | 构建 | JDK 17 + Android SDK/NDK，`./gradlew ZalithLauncher:assembleRelease` |
 | 核心原则 | **Context First. Less Steps.** 能自动判断就不让用户选；能一步就别拆两步 |
 | 官方渠道 | GitHub <https://github.com/zzy89216/ZyNova> · Discord <https://discord.gg/dbHTApYNYJ> · X（主账号）<https://x.com/ZyNovaProject> |
-| 官网 | <https://zzy89216.github.io/ZyNova/>（根路径默认英文；`/EN/` 英文、`/zh-CN` 中文，页脚可切换）；国内镜像 <https://zynova-launcher.pages.dev/>（根路径默认中文）。源码在 `website/`，推送后两站自动发布 |
 | 联系邮箱 | <ZyNovaLauncher@outlook.com>（唯一公开项目邮箱） |
 
 ## 二、当前状态（写这份文档时的事实）
@@ -146,7 +140,7 @@
 
 ### 0. 前置
 - 版本号只改 `modules/ZalithLauncher/gradle.properties`（name + code），**别处不要写死版本号**。
-- 同步：`meta/CHANGELOG.md`、`meta/HANDOFF.md`、`docs/`，以及介绍页 `README.md`（英文默认）/ `README_ZH.md` + `i18n/*/README.md`（25 种语言，索引见 `i18n/README.md`）；**官网内容见本节第 7 步**。
+- 同步：`meta/CHANGELOG.md`、`meta/HANDOFF.md`、`docs/`，以及介绍页 `README.md`（英文默认）/ `README_ZH.md` + `i18n/*/README.md`（25 种语言，索引见 `i18n/README.md`）。
 - 推送命令（Token 只放命令行，**绝不入库**）：
   ```bash
   git -c credential.helper= push "https://<user>:<TOKEN>@github.com/zzy89216/ZyNova.git" HEAD:main
@@ -235,52 +229,6 @@ POST /repos/zzy89216/ZyNova/releases
 ### 6. 修 Bug 必须升版本号
 已发布的 tag **不覆盖、不改写**。修 Bug → 升 code/name → 正常发新版本。
 
-### 7. 官网（`website/`）同步（每次发版 / 界面变更必做）
-
-官网：<https://zzy89216.github.io/ZyNova/>。
-源码在 `website/`（React + TypeScript + Vite，HashRouter，`base='/ZyNova/'`），由
-`.github/workflows/website.yml` 在推送 `main` 且改动 `website/**` 时自动构建并发布到 GitHub Pages
-（Pages 的 `build_type` 为 `workflow`，不要改回 branch 发布）。
-
-每次发版或用户可见功能 / 界面变化后，必须同步官网：
-
-1. **版本与更新日志**：`website/src/config/releases.ts` 增加新版本条目（版本号、正式 / 预发行、真实日期、
-   Release 链接、要点），并让 `LATEST` 指向最新正式版；**不要编造日期或内容**。
-2. **下载入口**：首页与 Download 页的 APK 直链由 `releases.ts` 生成
-   （`releases/download/v<版本>/ZyNova-<版本>.apk`），版本号对得上即可，不用手改 URL。
-3. **截图**：界面有明显变化时替换 / 补充 `website/public/shots/`（`home`、`ai-install`、`download`、
-   `renderer-list`、`multiplayer`、`music` 等），保持同一套截图风格，不要用概念图冒充真实截图。
-4. **链接**：外部链接只在 `website/src/config/links.ts` 改；未确认的链接保持 `null`（页面显示「待配置」），
-   不要指向无关页面。
-5. **文案**：首页 / 产品页的能力描述必须与 README、`docs/` 一致；不写未实现的功能。
-6. 推送后等 `Website` workflow 变绿，再打开线上地址确认（调试时可用 `?static=1` 跳过滚动动画截图检查）。
-7. **多语言同步**：改官网文案必须同时改 `website/src/i18n/zh.ts` 与 `en.ts`（`en.ts` 以中文 dict 为类型，漏 key 会编译失败）；
-   推送后分别打开 `/EN/` 与 `/zh-CN/` 确认，并检查页脚语言切换正常。
-
-8. **入口同步**：`README.md` / `README_ZH.md`、`i18n/*/README.md` 各语言介绍页、`docs/README.md` 与
-   `docs/zh|en/README.md` 索引都必须保留官网链接。**中文介绍页**（`README_ZH.md`、`i18n/zh-Hant/README.md`）
-   指向国内镜像 <https://zynova-launcher.pages.dev/>；**其他语言**指向 GitHub Pages 主站
-   <https://zzy89216.github.io/ZyNova/>。发版时检查这些入口不要失效或指向旧站。
-9. **镜像站（Cloudflare Pages）**：`.github/workflows/website.yml` 会用 `base=/` 再构建一份并发布到 Cloudflare Pages
-   （<https://zynova-launcher.pages.dev/>，根路径默认中文），页脚「镜像站」入口由仓库 Variable `MIRROR_SITE` 注入，无需改代码。
-   **APK 不做镜像**，下载统一指向 GitHub Releases；不要把第三方加速链接标成官方镜像。
-   **不要删除/不要弄坏 Google 站点验证**：主站 + 镜像站都用 HTML 方式验证（`*.pages.dev` 改不了 DNS）。
-   验证 meta 与验证文件 `google*.html` 由 `scripts/postbuild.mjs` 在对应构建里注入 / 复制：主站构建传
-   `GOOGLE_SITE_VERIFICATION_MAIN` / `GOOGLE_VERIFICATION_FILE_MAIN`，镜像构建传 `GOOGLE_SITE_VERIFICATION` /
-   `GOOGLE_VERIFICATION_FILE`；**这些值都只存在 Actions Secrets（加密）**，不在代码/文档里，查不到真实值。
-   **清理 / 重构时绝对不要删**：`website/scripts/google-verification/` 目录、`scripts/postbuild.mjs` 里的 Google 注入逻辑、
-   workflow 的 `GOOGLE_*` 传参、以及线上 `google*.html` 和 meta——删掉会让 Search Console 验证失效（需要重新验证）。
-   换 token / 换文件时只改对应 Secret，再 `workflow_dispatch`（必须从 main）。
-   密钥只放 GitHub Secrets（加密），绝不入库；配置细节见 `website/AGENT_GUIDE.md`。
-   维护者日常只需提供 **GitHub Token**（推送用）即可，Cloudflare 凭据已存在 Secrets，推送 `main` 会自动更新两站。
-
-10. **全站同步确认（缺一不可）**：推送后确认 `Website` workflow 绿，然后实际打开
-   主站根（英文）、主站 `/zh-CN/`、镜像站根（中文）、镜像站 `/EN/`、页脚「镜像站」入口、README 各语言链接；
-   有任何 404 / 破图 / 语言错位都算没完成。
-
-- 本地预览：`cd website && npm install && npm run dev`；构建：`npm run build`（产物 `website/dist/` 已在
-  `.gitignore`，不要提交）。
-- 只改官网不会触发 APK 编译（`build_apk.yml` 的 `paths-ignore` 已包含 `website/**`）。
 
 ## 五、文档规则（维护者最在意这条）
 
@@ -292,7 +240,6 @@ POST /repos/zzy89216/ZyNova/releases
 6. **版本号只能有一个来源**（`gradle.properties`），文档里的数字必须与它一致。
 7. **改完必须全量检查**：坏链、中英对齐、索引登记、版本一致、CHANGELOG 首条；
    本地可以跑 `python3 .github/scripts/check_docs.py`，push 后 `Docs Check` 工作流也会跑同一套检查。
-8. **介绍页与文档索引都要有官网入口**：根目录 README（中英）、i18n 各语言介绍页、`docs/` 三个索引页都要保留官网链接，发版时一并同步。
 9. **`meta/THIRD_PARTY_NOTICES.md` 有两个副本**：`meta/` 仓库版 + `modules/ZalithLauncher/src/main/assets/licenses/` 的 APK 内版本。
    应用内「第三方声明」页渲染的是**APK 里那份**，所以改动必须两边同步，**并且跟着一次真实构建走**——
    只改仓库会造成「应用内文本 ≠ 仓库文本」。
@@ -327,7 +274,6 @@ PY
 | 条款文本冻结 | APK 内的条款/声明是打包时冻结的，改条款必须重新构建 |
 | `gradle.properties` 位置 | 版本号在 `modules/ZalithLauncher/gradle.properties`，不在根目录 |
 | `namespace` | 不要改 `com.movtery.zalithlauncher`，否则要改几百个文件的 package |
-| 官网从分支部署 | `Website` 只应在 `main` 上部署；从其它分支 `workflow_dispatch` 时，build + Cloudflare 镜像会成功，但 GitHub Pages deploy 会被 `github-pages` 环境的分支策略拒绝 → **镜像更新了、主站没更新**。分支上只做本地 build 验证，确认后合回 `main` 再部署。 |
 
 ## 七、历史决定（避免反复讨论）
 
