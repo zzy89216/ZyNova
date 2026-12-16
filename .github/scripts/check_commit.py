@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 # 文本文件超过 5 MB 视为误提交；二进制依赖（AAR / SO / 运行时压缩包等）另有阈值。
 MAX_TEXT_FILE_MB = 5
 MAX_BINARY_FILE_MB = 100
-EXPECTED_AUTHOR_EMAIL = "zzy89216-gif@users.noreply.github.com"
+EXPECTED_AUTHOR_EMAIL = "zzy89216@users.noreply.github.com"
 
 # 项目本来就随包分发的二进制（渲染器 AAR、运行时、native 库），不属于「误提交」。
 BINARY_EXTENSIONS = (

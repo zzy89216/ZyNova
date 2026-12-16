@@ -82,7 +82,7 @@ def check_index(lang):
     index = read(os.path.join(folder, "README.md"))
     registered = {}
     pattern = (
-        r"\[([^\]]+)\]\(https://github\.com/zzy89216-gif/ZyNova/blob/main/docs/"
+        r"\[([^\]]+)\]\(https://github\.com/zzy89216/ZyNova/blob/main/docs/"
         + lang
         + r"/([A-Za-z0-9_\-]+\.md)(?:#[^)]*)?\)"
     )

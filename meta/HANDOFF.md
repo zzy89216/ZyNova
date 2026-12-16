@@ -58,7 +58,7 @@
 
 - 官网源码在 `website/`（React + TypeScript + Vite，HashRouter，`base='/ZyNova/'`），不在 APK 里，**不进 APK 构建**。
 - 线上：
-  - 主站 **<https://zzy89216-gif.github.io/ZyNova/>**：根路径默认英文，`/EN/` 英文、`/zh-CN` 中文；
+  - 主站 **<https://zzy89216.github.io/ZyNova/>**：根路径默认英文，`/EN/` 英文、`/zh-CN` 中文；
   - 国内镜像 **<https://zynova-launcher.pages.dev/>**（Cloudflare Pages）：根路径默认中文，`/EN/` 英文。
   - 两站由同一个 `.github/workflows/website.yml` 部署：推 `main` 且改动 `website/**` 时，先构建 GitHub Pages 版本，
     再用 `base=/` 构建一份（带 `VITE_DEFAULT_LANG=zh-CN`）发布到 Cloudflare Pages。
@@ -3101,7 +3101,7 @@ unset GITHUB_TOKEN
 
 ```bash
 TOKEN="<TOKEN>"
-REPO="zzy89216-gif/ZyNova"
+REPO="zzy89216/ZyNova"
 
 # 最近的运行
 curl -s -H "Authorization: Bearer $TOKEN" \
@@ -3530,7 +3530,7 @@ Android 工程主要在仓库根目录与 `modules/ZalithLauncher/`，文档为 
 
 ## 十一、当前仓库信息
 
-- 仓库：`zzy89216-gif/ZyNova`（public）
+- 仓库：`zzy89216/ZyNova`（public）
 - 分支：`main`
 - 最新版本：**27.10.1（测试版 pre-release，已发布）**
 - 历史版本：27.10.1、27.9.0、27.7.1、27.7.0、27.6.0、27.5.1、27.5.0、27.4.0、27.3.0、27.2.0、27.1.2、27.1.1、27.1.0、26.4.2、26.4.1、26.4.0、26.3.0、26.2.6、26.2.5、26.2.4、26.2.3、26.2.2、26.2.1、26.2.0、26.1.1、26.1.0、v2.5.1、v2.5
@@ -3596,7 +3596,7 @@ Token 只放在环境变量或临时凭据助手里，用完即弃（见第八�
 
 ```bash
 TOKEN="$GITHUB_TOKEN"   # 只从环境变量读，不要把值写进任何文件
-REPO="zzy89216-gif/ZyNova"
+REPO="zzy89216/ZyNova"
 
 # 1. 改代码 + 版本号（modules/ZalithLauncher/gradle.properties 的 launcher_version_name / _code）
 #    并同步文档（CHANGELOG / HANDOFF / README ×3 / THIRD_PARTY_NOTICES），然后 push 到 main

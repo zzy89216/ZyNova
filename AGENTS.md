@@ -37,7 +37,7 @@
 - 文档：`docs/zh` + `docs/en`（成对）、`docs/*/README.md` 索引、`meta/CHANGELOG.md`、`meta/HANDOFF.md`；
 - APK：`gradle.properties` 版本号 → Release 资产 → 官网下载直链版本号一致。
 
-**发布前逐项确认**：主站 <https://zzy89216-gif.github.io/ZyNova/>、中文 <https://zzy89216-gif.github.io/ZyNova/zh-CN/>、
+**发布前逐项确认**：主站 <https://zzy89216.github.io/ZyNova/>、中文 <https://zzy89216.github.io/ZyNova/zh-CN/>、
 镜像站 <https://zynova-launcher.pages.dev/>（根默认中文）、`/EN/`、页脚「镜像站」入口、README 链接、坏链 0、CI 全绿。
 任何一项没过，就不算完成。
 
@@ -62,7 +62,7 @@
 | 构建 | JDK 17 + Android SDK/NDK，`./gradlew ZalithLauncher:assembleRelease` |
 | 核心原则 | **Context First. Less Steps.** 能自动判断就不让用户选；能一步就别拆两步 |
 | 官方渠道 | GitHub <https://github.com/zzy89216/ZyNova> · Discord <https://discord.gg/dbHTApYNYJ> · X（主账号）<https://x.com/ZyNovaProject> |
-| 官网 | <https://zzy89216-gif.github.io/ZyNova/>（根路径默认英文；`/EN/` 英文、`/zh-CN` 中文，页脚可切换）；国内镜像 <https://zynova-launcher.pages.dev/>（根路径默认中文）。源码在 `website/`，推送后两站自动发布 |
+| 官网 | <https://zzy89216.github.io/ZyNova/>（根路径默认英文；`/EN/` 英文、`/zh-CN` 中文，页脚可切换）；国内镜像 <https://zynova-launcher.pages.dev/>（根路径默认中文）。源码在 `website/`，推送后两站自动发布 |
 | 联系邮箱 | <ZyNovaLauncher@outlook.com>（唯一公开项目邮箱） |
 
 ## 二、当前状态（写这份文档时的事实）
@@ -151,7 +151,7 @@
   ```bash
   git -c credential.helper= push "https://<user>:<TOKEN>@github.com/zzy89216/ZyNova.git" HEAD:main
   ```
-- 提交作者必须是 `ZyNova Dev <zzy89216-gif@users.noreply.github.com>`。
+- 提交作者必须是 `ZyNova Dev <zzy89216@users.noreply.github.com>`。
 
 ### 1. 等 push 构建绿
 ```bash
@@ -237,7 +237,7 @@ POST /repos/zzy89216/ZyNova/releases
 
 ### 7. 官网（`website/`）同步（每次发版 / 界面变更必做）
 
-官网：<https://zzy89216-gif.github.io/ZyNova/>。
+官网：<https://zzy89216.github.io/ZyNova/>。
 源码在 `website/`（React + TypeScript + Vite，HashRouter，`base='/ZyNova/'`），由
 `.github/workflows/website.yml` 在推送 `main` 且改动 `website/**` 时自动构建并发布到 GitHub Pages
 （Pages 的 `build_type` 为 `workflow`，不要改回 branch 发布）。
@@ -260,7 +260,7 @@ POST /repos/zzy89216/ZyNova/releases
 8. **入口同步**：`README.md` / `README_ZH.md`、`i18n/*/README.md` 各语言介绍页、`docs/README.md` 与
    `docs/zh|en/README.md` 索引都必须保留官网链接。**中文介绍页**（`README_ZH.md`、`i18n/zh-Hant/README.md`）
    指向国内镜像 <https://zynova-launcher.pages.dev/>；**其他语言**指向 GitHub Pages 主站
-   <https://zzy89216-gif.github.io/ZyNova/>。发版时检查这些入口不要失效或指向旧站。
+   <https://zzy89216.github.io/ZyNova/>。发版时检查这些入口不要失效或指向旧站。
 9. **镜像站（Cloudflare Pages）**：`.github/workflows/website.yml` 会用 `base=/` 再构建一份并发布到 Cloudflare Pages
    （<https://zynova-launcher.pages.dev/>，根路径默认中文），页脚「镜像站」入口由仓库 Variable `MIRROR_SITE` 注入，无需改代码。
    **APK 不做镜像**，下载统一指向 GitHub Releases；不要把第三方加速链接标成官方镜像。

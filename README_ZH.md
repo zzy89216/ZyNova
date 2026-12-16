@@ -4,7 +4,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/header-dark.png">
     <img src="docs/assets/readme/header-light.png" width="600" alt="ZyNova">
   </picture>
-  </a>
 </p>
 
 <p align="center">
