@@ -51,5 +51,5 @@ decorative and never affects launching or downloading.
 The feed comes from public endpoints. It needs no sign-in and never uses your Minecraft or third-party account data.
 Imported local card content is stored only in the launcher's own settings and is never uploaded.
 
-See also: [Daily usage](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/en/usage.md) ·
-[Installing or importing worlds](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/en/install-world.md)
+See also: [Daily usage](https://github.com/zzy89216/ZyNova/blob/main/docs/en/usage.md) ·
+[Installing or importing worlds](https://github.com/zzy89216/ZyNova/blob/main/docs/en/install-world.md)

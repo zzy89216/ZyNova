@@ -60,7 +60,7 @@ A：玻璃只有一层背景模糊、没有任何常驻动画。仍卡的话到 
 **Q：删除版本为什么慢？会不会卡死？**
 A：删除会先把整个版本目录扫一遍（统计文件数和大小），再逐个删，大版本本来就要一会儿。
 现在是全屏的确定进度：能看阶段、文件数、大小和当前文件，随时可以取消；取消会把版本尽量恢复回列表，
-取消前已经删掉的文件会明确提示。详见 [日常使用](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/zh/usage.md)。
+取消前已经删掉的文件会明确提示。详见 [日常使用](https://github.com/zzy89216/ZyNova/blob/main/docs/zh/usage.md)。
 
 **Q：点了两次下载会怎样？**
 A：不会重复开始，也不会再按错误上报。游戏本体和整合包在任务进行中会提示或禁用按钮；资源下载页列表行的
@@ -69,7 +69,7 @@ A：不会重复开始，也不会再按错误上报。游戏本体和整合包�
 
 **Q：怎么反馈？**
 A：GitHub Issues 选对应模板；不确定选「其他 / 不确定」，或先来 Discord。
-安全问题（凭据泄露、越权等）请按 [SECURITY.md](https://github.com/zzy89216-gif/ZyNova/blob/main/SECURITY.md) 的渠道报告，不要先发公开 Issue。
+安全问题（凭据泄露、越权等）请按 [SECURITY.md](https://github.com/zzy89216/ZyNova/blob/main/SECURITY.md) 的渠道报告，不要先发公开 Issue。
 
 **Q：除了 GitHub 和 Discord，怎么联系你们？**
 A：项目邮箱只有一个，国内、海外都用它：

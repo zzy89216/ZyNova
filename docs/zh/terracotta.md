@@ -74,5 +74,5 @@
 
 支持与 FCL、HMCL、PCL CE（陶瓦）等 Scaffolding 客户端互通，对面不一定非要用本启动器。
 
-与[樱花内网穿透](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/zh/frp.md)的区别：陶瓦双方都要装 ZyNova、走 P2P；
+与[樱花内网穿透](https://github.com/zzy89216/ZyNova/blob/main/docs/zh/frp.md)的区别：陶瓦双方都要装 ZyNova、走 P2P；
 樱花只要房主有账号，对方用原版客户端也能连。

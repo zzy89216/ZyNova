@@ -11,16 +11,16 @@
 
 # ZyNova
 
-> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216-gif/ZyNova/releases/latest)
+> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216/ZyNova/releases/latest)
 
 [![Platform](https://img.shields.io/badge/Platform-Android-brightgreen)](https://developer.android.com/)
-[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216-gif/ZyNova/releases/tag/v28.6.1)
+[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216/ZyNova/releases/tag/v28.6.1)
 
 Ein Launcher für **Minecraft: Java Edition** unter Android, unabhängig gepflegt auf Basis des ZalithLauncher2-Quellcodes. Kein offizieller Build.
 
 ## Download
 
-- <https://github.com/zzy89216-gif/ZyNova/releases> (immer die neueste Version)
+- <https://github.com/zzy89216/ZyNova/releases> (immer die neueste Version)
 
 Android 8.0 oder neuer; APK direkt installieren und beim ersten Start den Anweisungen auf dem Bildschirm folgen.
 
@@ -46,7 +46,7 @@ Stimmt der Fingerabdruck nicht, nicht installieren; bietet die Release-Seite ein
 
 ## Unterstützung
 
-[Issues](https://github.com/zzy89216-gif/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
+[Issues](https://github.com/zzy89216/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
 
 ## Lizenz
 

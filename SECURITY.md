@@ -5,7 +5,7 @@ ZyNova Launcher 是个人维护的开源项目（GPL-3.0，非官方）。本文
 
 ## 报告漏洞
 
-- **GitHub Security Advisories（推荐）**：<https://github.com/zzy89216-gif/ZyNova/security/advisories/new>
+- **GitHub Security Advisories（推荐）**：<https://github.com/zzy89216/ZyNova/security/advisories/new>
 - **邮箱**：<ZyNovaLauncher@outlook.com>
 
 请尽量提供：受影响版本、复现步骤或代码位置、影响范围。我们会在核查后按实际影响修复，
@@ -18,7 +18,7 @@ ZyNova Launcher 是个人维护的开源项目（GPL-3.0，非官方）。本文
 2. **按实际影响定级**：不采信未经验证的“高危”定性，也不把没有修复的问题写成已修复。
 3. **修复可回退**：涉及用户数据的改动尽量保留找回途径（例如删除先进回收站）。
 4. **不背书**：本项目不对任何第三方报告、报告发送方或其主张背书；
-   官方口径只以本仓库、[更新日志](meta/CHANGELOG.md) 与 [Releases](https://github.com/zzy89216-gif/ZyNova/releases) 为准。
+   官方口径只以本仓库、[更新日志](meta/CHANGELOG.md) 与 [Releases](https://github.com/zzy89216/ZyNova/releases) 为准。
 
 ## 记录
 

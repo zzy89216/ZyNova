@@ -102,7 +102,7 @@ class PiracyWarningActivity : ComponentActivity() {
     private fun RedWarningScreen(onExit: () -> Unit) {
         var countdown by remember { mutableIntStateOf(20) }
         val uriHandler = LocalUriHandler.current
-        val officialUrl = "https://github.com/zzy89216-gif/ZyNova"
+        val officialUrl = "https://github.com/zzy89216/ZyNova"
 
         LaunchedEffect(Unit) {
             while (countdown > 0) {
@@ -172,7 +172,7 @@ class PiracyWarningActivity : ComponentActivity() {
                         textDecoration = androidx.compose.ui.text.style.TextDecoration.Underline
                     )
                     Text(
-                        text = "github.com/zzy89216-gif/zynova",
+                        text = "github.com/zzy89216/zynova",
                         color = Color.White,
                         fontSize = 14.sp,
                         textAlign = TextAlign.Center

@@ -1,7 +1,7 @@
 # Glass material
 
 > The “dynamic glass” toggle is gone: glass is now a global base material, not an optional effect.
-> The options live under **Settings → Basics**; see [Theme and appearance](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/en/theme.md) for the trade-offs.
+> The options live under **Settings → Basics**; see [Theme and appearance](https://github.com/zzy89216/ZyNova/blob/main/docs/en/theme.md) for the trade-offs.
 
 - There is exactly **one** background blur in the whole app: the background layer is blurred once, cards / buttons / dialogs never blur anything themselves.
 - Card material = a vertical low-alpha gradient plus a 1px edge; white on dark themes, black on light themes.

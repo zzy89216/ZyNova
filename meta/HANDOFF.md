@@ -19,7 +19,7 @@
 - **项目名**：ZyNova（全名 ZyNova Launcher）
 - **性质**：基于 [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) 开源代码开发的 **非官方修改版** Minecraft: Java Edition Android 启动器
 - **许可证**：GPL-3.0（上游也是 GPL-3.0，ZyNova 必须保持开源）
-- **GitHub 仓库**：<https://github.com/zzy89216-gif/ZyNova>（分支 `main`）
+- **GitHub 仓库**：<https://github.com/zzy89216/ZyNova>（分支 `main`）
 - **Discord**：<https://discord.gg/dbHTApYNYJ>（**永久邀请**，Discord API 校验 `expires_at = null`）
 - **官方 X（主账号）**：<https://x.com/ZyNovaProject>
 - **邮箱**：<ZyNovaLauncher@outlook.com>（唯一公开项目邮箱）
@@ -130,7 +130,7 @@
 ### 28.5.9 预发行版（防盗版页全屏 / 联机页去重 / 主页开关）
 
 - `PiracyWarningActivity`：`WindowCompat.setDecorFitsSystemWindows(false)` + 隐藏系统栏，红色铺满整屏；
-  官方 GitHub 链接改为可点击（`LocalUriHandler` 打开 `https://github.com/zzy89216-gif/ZyNova`）。
+  官方 GitHub 链接改为可点击（`LocalUriHandler` 打开 `https://github.com/zzy89216/ZyNova`）。
 - 联机页：删除红石页里与左侧教程标签重复的 `LinkGuideCard`（文件一并删除），所有联机方式只保留一套步骤教程。
 - 设置 → 基础设置 → 主页：`HomePageType` 从单选按钮改为 `Switch`（关=空白、开=卡片），
   新增 `settings_launcher_home_cards_title/summary` 中英文案；卡片大小仍只在开启时显示。
@@ -532,7 +532,7 @@
 - **发布形态**：只有通用版 APK + mapping，`arm64` flavor 已删除。
 
 
-> 发布地址：<https://github.com/zzy89216-gif/ZyNova/releases/tag/v28.1.0>
+> 发布地址：<https://github.com/zzy89216/ZyNova/releases/tag/v28.1.0>
 
 > 📌 **关于 tag 与 main 的关系（约定）**
 > **Release 的 tag 指向「打包该版本 APK 所用的那个提交」，main 可以比它更靠前。**
@@ -679,7 +679,7 @@
 
 ### 27.10.2 玻璃地基 + 个性化页 + Quilt 保护 + AI 界面重做（测试版）🧪
 
-> 状态：**测试版（pre-release）**，已发布：<https://github.com/zzy89216-gif/ZyNova/releases/tag/v27.10.2>
+> 状态：**测试版（pre-release）**，已发布：<https://github.com/zzy89216/ZyNova/releases/tag/v27.10.2>
 > 对应议题 #42 的第 1~4、6 项，外加两个真机反馈的 bug；议题 #42 已关闭，遗留项见第二节「27.10.2 遗留」。
 
 **1. 玻璃地基（删掉「动态玻璃」这个概念）**
@@ -786,7 +786,7 @@ AI `ContentTools` 全部走同一套判定。CurseForge 侧 Quilted / Legacy 的
 
 ### 27.9.0 上游跟进 + 移除 Ironized Zink + LTW 实验性 + 收藏/导出/崩溃分析 🧪
 
-> 状态：**已发布** <https://github.com/zzy89216-gif/ZyNova/releases/tag/v27.9.0>，
+> 状态：**已发布** <https://github.com/zzy89216/ZyNova/releases/tag/v27.9.0>，
 > 资产为 universal + arm64-v8a 两个 APK 与 `mapping.universal.zip`。
 
 **一、移除 Ironized Zink**
@@ -843,7 +843,7 @@ AI `ContentTools` 全部走同一套判定。CurseForge 侧 Quilted / Legacy 的
 
 ### 27.8.0 Agent 能装游戏 / 装整合包 / 改配置，下载彻底静默 ✅
 
-> **已发布（含修补）**：<https://github.com/zzy89216-gif/ZyNova/releases/tag/v27.8.0>
+> **已发布（含修补）**：<https://github.com/zzy89216/ZyNova/releases/tag/v27.8.0>
 > 本版本已按原样发布（tag `v27.8.0` → `1f82bc2`）。它已知的三处体验问题
 > （点下载顶部没反馈 / 任务面板自动弹出 / 设置页动画拖尾）**不在 27.8.0 里修**，
 > 而是以 **27.8.1** 补丁版发布 —— 同版本号替换 APK 不会触发应用内更新。
@@ -2612,7 +2612,7 @@ HTTP 403
 
 #### 27.10.2 计划（统一跟踪：Issue #42）✅ 已随 27.10.2 测试版完成
 
-> 议题：<https://github.com/zzy89216-gif/ZyNova/issues/42>
+> 议题：<https://github.com/zzy89216/ZyNova/issues/42>
 > 1~4、6 已全部落地（详见 27.10.2 小节）；第 5 项「陶瓦流程移植」只做了安全子集：
 > 房间码归一化、节点缓存 TTL、失败引导已完成，**手动端口 + Socket 探测未做**——
 > Android 端由原生扫描局域网端口，没有手填端口的落点。
@@ -3051,7 +3051,7 @@ unset GITHUB_TOKEN
 > - **推荐上面的方式**：它不会把 Token 写进 `.git/config`，收尾无需额外清理。
 > - 另一种常见做法是把 Token 拼进 remote URL（`https://<user>:<token>@github.com/...`），
 >   虽然**只会留在本地 `.git/config`、不会被提交**，但收尾时必须手动清掉：
->   `git remote set-url origin https://github.com/zzy89216-gif/ZyNova.git`
+>   `git remote set-url origin https://github.com/zzy89216/ZyNova.git`
 > - 无论用哪种方式，**Token 都不要写进任何文件或提交**。
 
 ---
@@ -3124,7 +3124,7 @@ curl -sL -H "Authorization: Bearer $TOKEN" \
    - Token 只通过环境变量 / 凭据助手 / GitHub Secrets 传入，**不要写进 `git remote` 以外的任何文件**，
      更不要写进源码、文档、workflow（workflow 里必须用 `${{ secrets.XXX }}`）
    - 克隆 / 推送时即使把 Token 放进 `git remote` 的 URL，也只会留在本地 `.git/config`（不会被提交），
-     但收尾时应当把它清掉：`git remote set-url origin https://github.com/zzy89216-gif/ZyNova.git`
+     但收尾时应当把它清掉：`git remote set-url origin https://github.com/zzy89216/ZyNova.git`
    - `modules/ZalithLauncher/gradle.properties` 里的 `default_store_password` / `default_key_password`
      是**上游公开**的默认签名口令（官方 debug 密钥本来就公开），属于刻意保留的项目资产，不要删；
      CI 会用 `KEY_PASSWORD` / `STORE_PASSWORD` Secrets 覆盖它们
@@ -3673,7 +3673,7 @@ curl -sL -X POST -H "Authorization: Bearer $TOKEN" \
    不要把编译日志、`.env`、凭据文件、临时脚本一起传上去。
 3. **Token 侧**：Token 只在 shell 变量或环境变量里用，**不要写进任何文件**；
    收尾时把本地工作副本删掉即可让 `.git/config` 里的带 Token 的 remote URL 一并消失，
-   也可以用 `git remote set-url origin https://github.com/zzy89216-gif/ZyNova.git` 清掉。
+   也可以用 `git remote set-url origin https://github.com/zzy89216/ZyNova.git` 清掉。
 4. **Release 说明**：更新日志可以详细，但不要写入任何仅内部可见的信息（内网地址、密钥提示等）。
 5. **第三方合规复检**：
    - 确认本版本新增 / 移除的组件，`THIRD_PARTY_NOTICES.md`、`assets/licenses/`、
@@ -3687,7 +3687,7 @@ curl -sL -X POST -H "Authorization: Bearer $TOKEN" \
 LTW 实验性（仅 arm64）；收藏按钮补到资源页与详情页；导出只留 Modrinth；
 崩溃页新增「崩溃分析 · 怎么处理」；AI 设置页与输入框重做；微软登录轮询修复；
 构建拆成 universal + arm64 两个 APK。发布地址：
-<https://github.com/zzy89216-gif/ZyNova/releases/tag/v27.9.0>。
+<https://github.com/zzy89216/ZyNova/releases/tag/v27.9.0>。
 用户文档已拆到 `docs/zh/` 与 `docs/en/`，各 78 篇，入口 `docs/README.md`。）
 
 **27.4.0**：2026-10-16（27.4.0 已开发完成 —— 新增并默认启用「自动」渲染器
@@ -3732,7 +3732,7 @@ surface 重建后渲染状态未恢复、窗口引用计数多算）；
   文档规则仍在 [`AGENTS.md`](../AGENTS.md) 第五节，检查命令也留在那儿。
 
 ### 下次发版要做的
-已转到 Issue 跟踪，不在文档里维护清单：<https://github.com/zzy89216-gif/ZyNova/issues/50>。
+已转到 Issue 跟踪，不在文档里维护清单：<https://github.com/zzy89216/ZyNova/issues/50>。
 一句话：**下次打 APK 时，把官方 X 和项目邮箱写进「关于页」**。
 
 ---

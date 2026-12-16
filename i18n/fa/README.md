@@ -12,16 +12,16 @@
 
 # ZyNova
 
-> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216-gif/ZyNova/releases/latest)
+> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216/ZyNova/releases/latest)
 
 [![Platform](https://img.shields.io/badge/Platform-Android-brightgreen)](https://developer.android.com/)
-[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216-gif/ZyNova/releases/tag/v28.6.1)
+[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216/ZyNova/releases/tag/v28.6.1)
 
 لانچر **Minecraft: Java Edition** برای اندروید که مستقل از کد ZalithLauncher2 نگهداری و منتشر می‌شود. نسخهٔ رسمی نیست.
 
 ## دانلود
 
-- <https://github.com/zzy89216-gif/ZyNova/releases> (همیشه آخرین نسخه)
+- <https://github.com/zzy89216/ZyNova/releases> (همیشه آخرین نسخه)
 
 اندروید ۸.۰ یا بالاتر؛ APK را مستقیم نصب کنید و در اولین اجرا دستورهای روی صفحه را دنبال کنید.
 
@@ -47,7 +47,7 @@ APKهای انتشار همیشه با یک گواهی امضا می‌شوند�
 
 ## پشتیبانی
 
-[Issues](https://github.com/zzy89216-gif/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
+[Issues](https://github.com/zzy89216/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
 
 ## پروانه
 

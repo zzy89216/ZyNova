@@ -11,10 +11,10 @@
 
 # ZyNova
 
-> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216-gif/ZyNova/releases/latest)
+> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216/ZyNova/releases/latest)
 
 [![Platform](https://img.shields.io/badge/Platform-Android-brightgreen)](https://developer.android.com/)
-[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216-gif/ZyNova/releases/tag/v28.6.1)
+[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216/ZyNova/releases/tag/v28.6.1)
 
 Trình khởi chạy **Minecraft: Java Edition** trên Android, phát triển độc lập từ mã nguồn ZalithLauncher2. Đây không phải bản dựng chính thức.
 
@@ -22,7 +22,7 @@ Trình khởi chạy **Minecraft: Java Edition** trên Android, phát triển đ
 
 ## Tải về
 
-- <https://github.com/zzy89216-gif/ZyNova/releases> (luôn dùng bản mới nhất)
+- <https://github.com/zzy89216/ZyNova/releases> (luôn dùng bản mới nhất)
 
 Android 8.0 trở lên; cài trực tiếp APK và trong lần mở đầu tiên, làm theo hướng dẫn trên màn hình.
 
@@ -48,7 +48,7 @@ Nếu dấu vân tay không khớp, đừng cài đặt; nếu trang phát hành
 
 ## Ủng hộ
 
-[Issues](https://github.com/zzy89216-gif/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
+[Issues](https://github.com/zzy89216/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
 
 ## Giấy phép
 

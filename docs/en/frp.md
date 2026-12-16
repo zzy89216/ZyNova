@@ -4,7 +4,7 @@ ZyNova offers several ways to play with friends (Terracotta, PCL, Hongshi, Sakur
 
 | Option | How it works | Requirements | Best for |
 |---|---|---|---|
-| [Terracotta](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/en/terracotta.md) | P2P mesh (EasyTier); both sides join the same virtual LAN | Both players use ZyNova | Friends, no port forwarding |
+| [Terracotta](https://github.com/zzy89216/ZyNova/blob/main/docs/en/terracotta.md) | P2P mesh (EasyTier); both sides join the same virtual LAN | Both players use ZyNova | Friends, no port forwarding |
 | PCL multiplayer (experimental) | Shares the Terracotta EasyTier + Scaffolding core; accepts PCL-CE / Scaffolding room codes | Both players use ZyNova | Interop with PCL-CE 3.0 users |
 | Hongshi multiplayer (experimental) | Hongshi public relay tunnel: the host creates a tunnel, guests connect to the address | The host can open a local port | Quick sessions without Terracotta |
 | SakuraFrp | Maps a local port to a public node (frp) | A SakuraFrp account + access key | The other side uses a PC client, or you don't want Terracotta |

@@ -66,7 +66,7 @@
 ### 🐛 修复
 
 - **防盗版红色页真全屏**：隐藏状态栏 / 导航栏，内容铺满整屏，不再在顶部留黑边。
-- **官方 GitHub 链接可点击**：点「前往官方 GitHub」直接跳转 `https://github.com/zzy89216-gif/ZyNova`。
+- **官方 GitHub 链接可点击**：点「前往官方 GitHub」直接跳转 `https://github.com/zzy89216/ZyNova`。
 - **联机页删除重复教程**：红石等联机方式已经有左侧「开始之前 / 房主 / 房客 / 出问题」标签教程，
   删掉右侧重复的「使用步骤」折叠卡片，所有联机方式统一只保留一套步骤。
 
@@ -1129,7 +1129,7 @@
 ## [27.10.2] - 2026-11-06
 
 > **测试版（pre-release）**：玻璃地基 + 个性化页 + Quilt 保护 + AI 界面重做，用于验证后再发正式版。
-> 发布地址：<https://github.com/zzy89216-gif/ZyNova/releases/tag/v27.10.2>
+> 发布地址：<https://github.com/zzy89216/ZyNova/releases/tag/v27.10.2>
 
 ### ✨ 新增
 
@@ -1175,7 +1175,7 @@
 ## [27.10.1] - 2026-11-05
 
 > **测试版（pre-release）**：用于验证樱花内网穿透与新界面，不是正式发行版。
-> 发布地址：<https://github.com/zzy89216-gif/ZyNova/releases/tag/v27.10.1>
+> 发布地址：<https://github.com/zzy89216/ZyNova/releases/tag/v27.10.1>
 
 ### ✨ 新增
 
@@ -1203,7 +1203,7 @@
 ## [27.9.0] - 2026-11-03
 
 本版本是一次「上游跟进 + 自有功能重做」的集中更新；**已发布**：
-<https://github.com/zzy89216-gif/ZyNova/releases/tag/v27.9.0>。
+<https://github.com/zzy89216/ZyNova/releases/tag/v27.9.0>。
 
 ### ✨ 新增
 
@@ -2884,4 +2884,4 @@ Ironized Zink 完整集成其原生配置与 4 个官方预设；同时修复主
 
 - 本项目基于 [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2)，遵循 **GPL-3.0** 许可证
 - ZyNova 是 ZalithLauncher2 的非官方修改版本，并非官方发布
-- 关于 26.1.0 之后的发展方向与待办，统一在 [GitHub Issues](https://github.com/zzy89216-gif/ZyNova/issues) 里跟踪
+- 关于 26.1.0 之后的发展方向与待办，统一在 [GitHub Issues](https://github.com/zzy89216/ZyNova/issues) 里跟踪

@@ -56,12 +56,12 @@
 | 名称 | ZyNova（ZyNova Launcher） |
 | 性质 | 基于 [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2)（上游官网 <https://www.zalithlauncher.cn/>）的**非官方** Minecraft: Java Edition Android 启动器 |
 | 许可证 | GPL-3.0（上游同为 GPL-3.0，必须保持开源） |
-| 仓库 | <https://github.com/zzy89216-gif/ZyNova>，分支 `main` |
+| 仓库 | <https://github.com/zzy89216/ZyNova>，分支 `main` |
 | 包名 | `com.zynova.launcher`（namespace 仍是 `com.movtery.zalithlauncher`，**不要改**） |
 | 最低系统 | Android 8.0（`minSdk 26`），`targetSdk 34`，`compileSdk 37` |
 | 构建 | JDK 17 + Android SDK/NDK，`./gradlew ZalithLauncher:assembleRelease` |
 | 核心原则 | **Context First. Less Steps.** 能自动判断就不让用户选；能一步就别拆两步 |
-| 官方渠道 | GitHub <https://github.com/zzy89216-gif/ZyNova> · Discord <https://discord.gg/dbHTApYNYJ> · X（主账号）<https://x.com/ZyNovaProject> |
+| 官方渠道 | GitHub <https://github.com/zzy89216/ZyNova> · Discord <https://discord.gg/dbHTApYNYJ> · X（主账号）<https://x.com/ZyNovaProject> |
 | 官网 | <https://zzy89216-gif.github.io/ZyNova/>（根路径默认英文；`/EN/` 英文、`/zh-CN` 中文，页脚可切换）；国内镜像 <https://zynova-launcher.pages.dev/>（根路径默认中文）。源码在 `website/`，推送后两站自动发布 |
 | 联系邮箱 | <ZyNovaLauncher@outlook.com>（唯一公开项目邮箱） |
 
@@ -149,13 +149,13 @@
 - 同步：`meta/CHANGELOG.md`、`meta/HANDOFF.md`、`docs/`，以及介绍页 `README.md`（英文默认）/ `README_ZH.md` + `i18n/*/README.md`（25 种语言，索引见 `i18n/README.md`）；**官网内容见本节第 7 步**。
 - 推送命令（Token 只放命令行，**绝不入库**）：
   ```bash
-  git -c credential.helper= push "https://<user>:<TOKEN>@github.com/zzy89216-gif/ZyNova.git" HEAD:main
+  git -c credential.helper= push "https://<user>:<TOKEN>@github.com/zzy89216/ZyNova.git" HEAD:main
   ```
 - 提交作者必须是 `ZyNova Dev <zzy89216-gif@users.noreply.github.com>`。
 
 ### 1. 等 push 构建绿
 ```bash
-curl -s "https://api.github.com/repos/zzy89216-gif/ZyNova/actions/runs?per_page=3" -H "Authorization: Bearer $TOKEN"
+curl -s "https://api.github.com/repos/zzy89216/ZyNova/actions/runs?per_page=3" -H "Authorization: Bearer $TOKEN"
 ```
 push 到 main 会触发 `build_apk.yml`，**约 19 分钟**。**红构建不许发版。**
 
@@ -187,7 +187,7 @@ git ls-remote --tags origin   # 确认为空
 
 ### 3. 建 Release
 ```bash
-POST /repos/zzy89216-gif/ZyNova/releases
+POST /repos/zzy89216/ZyNova/releases
 {
   "tag_name": "vX.Y.Z",
   "target_commitish": "<完整 40 位 SHA>",

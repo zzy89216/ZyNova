@@ -11,10 +11,10 @@
 
 # ZyNova
 
-> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216-gif/ZyNova/releases/latest)
+> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216/ZyNova/releases/latest)
 
 [![Platform](https://img.shields.io/badge/Platform-Android-brightgreen)](https://developer.android.com/)
-[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216-gif/ZyNova/releases/tag/v28.6.1)
+[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216/ZyNova/releases/tag/v28.6.1)
 
 Android ke liye **Minecraft: Java Edition** launcher. ZalithLauncher2 ke code se mustaqil tor par banaya aur release kiya jata hai; ye official build nahi hai.
 
@@ -22,7 +22,7 @@ Android ke liye **Minecraft: Java Edition** launcher. ZalithLauncher2 ke code se
 
 ## Download
 
-- <https://github.com/zzy89216-gif/ZyNova/releases> (hamesha latest)
+- <https://github.com/zzy89216/ZyNova/releases> (hamesha latest)
 
 Android 8.0 ya us se naya; APK seedha install karein aur pehli baar kholne par screen ki hidayat par chalein.
 
@@ -48,7 +48,7 @@ Fingerprint match na kare to install na karein; agar release page par SHA256SUMS
 
 ## Support
 
-[Issues](https://github.com/zzy89216-gif/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
+[Issues](https://github.com/zzy89216/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
 
 ## Licence
 

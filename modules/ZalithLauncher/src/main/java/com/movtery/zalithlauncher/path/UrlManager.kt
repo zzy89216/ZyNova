@@ -67,7 +67,7 @@ const val URL_MCMOD: String = "https://www.mcmod.cn/"
 const val URL_MINECRAFT_VERSION_REPOS: String = "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json"
 const val URL_MINECRAFT_ASSETS_INDEX: String = "https://launchermeta.mojang.com/v1/packages"
 const val URL_MINECRAFT_PURCHASE = "https://www.xbox.com/games/store/minecraft-java-bedrock-edition-for-pc/9nxp44l49shj"
-const val URL_PROJECT: String = "https://github.com/zzy89216-gif/ZyNova"
+const val URL_PROJECT: String = "https://github.com/zzy89216/ZyNova"
 /**
  * ZyNova 社区 Discord 服务器
  *
@@ -96,7 +96,7 @@ const val URL_ZY_NOVA_LICENSE: String = "$URL_PROJECT/blob/main/LICENSE"
 const val URL_ZY_NOVA_NOTICES: String = "$URL_PROJECT/blob/main/THIRD_PARTY_NOTICES.md"
 const val URL_TERRACOTTA_SOURCE: String = "https://github.com/burningtnt/Terracotta"
 const val URL_ZY_NOVA_RELEASES: String = "$URL_PROJECT/releases"
-const val URL_ZY_NOVA_RELEASE_LATEST: String = "https://api.github.com/repos/zzy89216-gif/ZyNova/releases/latest"
+const val URL_ZY_NOVA_RELEASE_LATEST: String = "https://api.github.com/repos/zzy89216/ZyNova/releases/latest"
 
 /**
  * ZyNova 自己的赞助入口（爱发电）

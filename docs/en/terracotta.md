@@ -89,6 +89,6 @@ service and protocol may change at any time. Hongshi needs a direct network: if 
 
 Works with other Scaffolding clients such as FCL, HMCL and PCL CE; your friends do not have to use this launcher.
 
-Difference from [SakuraFrp](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/en/frp.md): Terracotta needs
+Difference from [SakuraFrp](https://github.com/zzy89216/ZyNova/blob/main/docs/en/frp.md): Terracotta needs
 ZyNova on both sides and connects peer-to-peer; SakuraFrp only needs a host account, and guests can use a
 vanilla client.

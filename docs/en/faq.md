@@ -48,7 +48,7 @@ install" after a launcher restart.
 **How do I report a problem?** Open a GitHub issue with the matching template; if you are unsure, pick
 "Other / Unsure", or ask on Discord first.
 For security issues (leaked credentials, privilege bypass, etc.) follow the channels in
-[SECURITY.md](https://github.com/zzy89216-gif/ZyNova/blob/main/SECURITY.md) instead of opening a public issue first.
+[SECURITY.md](https://github.com/zzy89216/ZyNova/blob/main/SECURITY.md) instead of opening a public issue first.
 
 **How can I reach you outside GitHub and Discord?**
 There is only one project mailbox, and it works everywhere:

@@ -9,7 +9,7 @@ and what you are allowed to do with it.
 | | |
 |---|---|
 | Licence | **GNU GPL-3.0** |
-| Full text | [`LICENSE`](https://github.com/zzy89216-gif/ZyNova/blob/main/LICENSE) in the repo root, also readable in-app under Settings → About & Plugins → Open source & compliance |
+| Full text | [`LICENSE`](https://github.com/zzy89216/ZyNova/blob/main/LICENSE) in the repo root, also readable in-app under Settings → About & Plugins → Open source & compliance |
 | Origin | Maintained from [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2) (upstream site: [zalithlauncher.cn](https://www.zalithlauncher.cn/)); ZyNova is an **unofficial modified build** |
 | Upstream credits | The copyright notices of Zalith Launcher 2 / Fold Craft Launcher / PojavLauncher are **kept intact** in `LICENSE` and in each source file header |
 
@@ -22,7 +22,7 @@ What GPL-3.0 means in plain words:
 ## 2. Third-party components
 
 The complete list with per-component copyright is in
-[THIRD_PARTY_NOTICES.md](https://github.com/zzy89216-gif/ZyNova/blob/main/meta/THIRD_PARTY_NOTICES.md);
+[THIRD_PARTY_NOTICES.md](https://github.com/zzy89216/ZyNova/blob/main/meta/THIRD_PARTY_NOTICES.md);
 in-app, Settings → About & Plugins → Open source & compliance lets you open each licence text.
 
 The ones that matter most:
@@ -68,7 +68,7 @@ the upstream interface code only. So "the corresponding source" is simply the up
 ## 6. Reporting a licensing problem
 
 If you believe a component here is handled incorrectly (missing credit, licence mismatch, unclear binary
-provenance), please open an issue: <https://github.com/zzy89216-gif/ZyNova/issues>.
+provenance), please open an issue: <https://github.com/zzy89216/ZyNova/issues>.
 Such reports take priority over feature requests.
 
 ## 7. Checklist before any public release (Douyin / Bilibili / group shares)
@@ -78,7 +78,7 @@ Because the app is now promoted publicly, shipping it counts as **real distribut
 | # | Requirement | Status |
 |---|---|---|
 | 1 | Ship the **full GPL-3.0 text** and copyright notices | ✅ `LICENSE` in the repo, readable in-app |
-| 2 | Provide the **complete corresponding source** (GPL/AGPL) | ✅ public repo <https://github.com/zzy89216-gif/ZyNova> |
+| 2 | Provide the **complete corresponding source** (GPL/AGPL) | ✅ public repo <https://github.com/zzy89216/ZyNova> |
 | 3 | Ship **third-party notices** (components + licences + copyright) | ✅ `meta/THIRD_PARTY_NOTICES.md`, also bundled in `assets/licenses/` |
 | 4 | Every third-party licence **full text** reachable | ✅ in-app: Settings → About & Plugins → Open source & compliance |
 | 5 | **AGPL-3.0** (Terracotta) called out, binary unmodified | ✅ notices §4 + prominent note on the About & Plugins page |

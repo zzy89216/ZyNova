@@ -11,10 +11,10 @@
 
 # ZyNova
 
-> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216-gif/ZyNova/releases/latest)
+> 📌 **Current release: 28.6.1** · [Releases](https://github.com/zzy89216/ZyNova/releases/latest)
 
 [![Platform](https://img.shields.io/badge/Platform-Android-brightgreen)](https://developer.android.com/)
-[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216-gif/ZyNova/releases/tag/v28.6.1)
+[![Release](https://img.shields.io/badge/Release-28.6.1-purple)](https://github.com/zzy89216/ZyNova/releases/tag/v28.6.1)
 
 Ένας launcher για **Minecraft: Java Edition** σε Android, που συντηρείται ανεξάρτητα με βάση τον κώδικα του ZalithLauncher2. Δεν είναι επίσημη έκδοση.
 
@@ -22,7 +22,7 @@
 
 ## Λήψη
 
-- <https://github.com/zzy89216-gif/ZyNova/releases> (πάντα την τελευταία έκδοση)
+- <https://github.com/zzy89216/ZyNova/releases> (πάντα την τελευταία έκδοση)
 
 Android 8.0 ή νεότερο· εγκαταστήστε απευθείας το APK και στην πρώτη εκκίνηση ακολουθήστε τις οδηγίες στην οθόνη.
 
@@ -48,7 +48,7 @@ Android 8.0 ή νεότερο· εγκαταστήστε απευθείας το
 
 ## Υποστήριξη
 
-[Issues](https://github.com/zzy89216-gif/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
+[Issues](https://github.com/zzy89216/ZyNova/issues) · [Discord](https://discord.gg/dbHTApYNYJ) · [X](https://x.com/ZyNovaProject) · <ZyNovaLauncher@outlook.com> · [Afdian](https://afdian.com/a/hizzy)
 
 ## Άδεια
 

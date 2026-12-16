@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zzy89216-gif/ZyNova/releases/latest/download/ZyNova-28.6.1.apk"><img src="docs/assets/readme/download.png" width="680" alt="Download the latest stable APK (Android 8.0+)"></a>
+  <a href="https://github.com/zzy89216/ZyNova/releases/latest/download/ZyNova-28.6.1.apk"><img src="docs/assets/readme/download.png" width="680" alt="Download the latest stable APK (Android 8.0+)"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/ui/status-zh-dark.png">
     <img src="docs/assets/readme/ui/status-zh-light.png" height="26" alt="当前版本 28.6.1 · Android 8.0+ · 通用 APK">
   </picture>
-  <a href="https://github.com/zzy89216-gif/ZyNova/releases"><img src="docs/assets/readme/ui/link-allreleases-zh.png" height="26" alt="所有版本"></a>
+  <a href="https://github.com/zzy89216/ZyNova/releases"><img src="docs/assets/readme/ui/link-allreleases-zh.png" height="26" alt="所有版本"></a>
 </p>
 
 <p align="center">

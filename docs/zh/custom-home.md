@@ -43,5 +43,5 @@
 资讯来自公开接口，不需要登录，也不会用到你的 Minecraft 或第三方账号信息。
 本地导入的卡片内容只存在启动器自己的设置里，不会上传。
 
-相关：[日常使用](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/zh/usage.md) ·
-[安装 / 导入存档](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/zh/install-world.md)
+相关：[日常使用](https://github.com/zzy89216/ZyNova/blob/main/docs/zh/usage.md) ·
+[安装 / 导入存档](https://github.com/zzy89216/ZyNova/blob/main/docs/zh/install-world.md)

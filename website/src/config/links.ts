@@ -1,5 +1,5 @@
 // 所有外部链接集中在这里。null = 未配置（UI 显示“待配置”，不会出现假链接）。
-const REPO = 'https://github.com/zzy89216-gif/ZyNova'
+const REPO = 'https://github.com/zzy89216/ZyNova'
 const BLOB = `${REPO}/blob/main`
 export const LINKS = {
   repo: REPO,

@@ -16,4 +16,4 @@ Find it under Singleplayer. Large worlds take longer on first load.
   work too; the row shows the instance, game version and last-played time ("Never played" if so).
 - The list only scans recently used instances and recently modified saves, so opening and leaving it stays fast.
 
-See also: [Daily usage](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/en/usage.md)
+See also: [Daily usage](https://github.com/zzy89216/ZyNova/blob/main/docs/en/usage.md)

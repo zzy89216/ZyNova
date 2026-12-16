@@ -16,4 +16,4 @@
   按存档文件夹名进入对应世界，存档文件夹名是中文也能直接进。
 - 列表只扫描最近使用的实例与最近改动过的存档，不会全盘扫描，进出页面都很快。
 
-相关：[日常使用](https://github.com/zzy89216-gif/ZyNova/blob/main/docs/zh/usage.md)
+相关：[日常使用](https://github.com/zzy89216/ZyNova/blob/main/docs/zh/usage.md)
